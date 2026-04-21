@@ -1,12 +1,24 @@
-## Welcome to the Game-Assets Wiki
+# Welcome to the Game-Assets Wiki
 
-### Overview :
-Two types of fruits that are specifically in different biomes/realms based off of Minecraft.
+## Overview :
+This project is about designing two types of fruits that are specifically in different biomes/realms based off of Minecraft.
 
-### End users :
-- For my end users, this is for the my Minecraft fans of all ages who always considered the game itself to have new things/updates than having the same object you'd get as materials and food included. People would want new materials, different types of food in other biomes depending on which game mode they play in.
-+ Any user that is either a teen or adult 
+## End users :
+- For my end users, this is for the my Minecraft fans of all ages who always thought about having the game to have new things/updates than having the same object they'd get as materials or food. People would want new materials, different types of food in other biomes depending on which game mode they play in.
+- I'd want my users to find this project enjoyable by finding something they haven't seen and used before in the future by making decent animations and make it stand out more in their dull biomes. They would expect my projects to be ordinary fruits compared to the other resources they collected but they would experience a 'unnatural' design from their past experiences in the game.
 
-There will be one fruit that can be found in the Pale Garden biome while the second fruit is in the overworld.
-> Overworld - The fruit will only be found at night time on a hanging tree
-> Pale Garden - This fruit will be found in the grounds 
+### Fruits that are found in their chosen biomes of choice.
+_Examples:_
+> - The first fruit is called a 'Honey Moon' because it is found at night and will be found hanging under a tree trunk - Spruce Forest
+> - The last fruit is called an 'Withering Berries' because it's  - Pale Garden
+
+---
+## Requirements :
+- Honey Moon
+1. Hanging from by a stem of a tree
+2. A opening and closing animation. {Opening in night, Closing at day}
+3. Make a falling animation or animate the stem between the tree and fruit being cut by shears
+- Withering Berries
+1. 
+2.
+3.
