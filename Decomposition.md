@@ -10,10 +10,11 @@
 - The fruit must include a stem attached to the top
   - Stem must have a thinner base than the main body (Fruit)
   - At least be aligned with the central axis of the fruits grid to maintain the Minecraft 'block-snapping' look
-4. 
 ---
 *Withering Berries*
-1. 
+1. Creating a flower structure as a outer layer for the berries
+> - Use a cube for the main base of a 'flower,' then extrude the faces outward to form petals
+> - Smaller cubes will be added inside the main base
 ### **Should**
 1. 
 
